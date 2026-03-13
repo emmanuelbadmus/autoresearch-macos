@@ -10,3 +10,8 @@ a61884b	1.395800	0.0	keep	TOTAL_BATCH_SIZE=2^15 DEVICE_BATCH_SIZE=16 (364 steps)
 d49dc60	1.377129	0.0	keep	MATRIX_LR=0.05
 1e9a1ad	1.380058	0.0	discard	MATRIX_LR=0.06 (too high)
 46e1f9d	1.439937	0.0	discard	HEAD_DIM=64 (slower and worse)
+447e93f	1.375737	0.0	keep	WEIGHT_DECAY=0.0
+d156e55	1.378830	0.0	discard	EMBEDDING_LR=1.0 (too high)
+fcb6f32	1.380437	0.0	discard	ADAM_BETAS=(0.9, 0.95) worse than 0.8
+c7a2b1c	1.382026	0.0	discard	cosine warmdown (worse than linear)
+070d4dc	1.386574	0.0	discard	DEPTH=3 (more steps but less capacity)
