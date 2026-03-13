@@ -1,2 +1,3 @@
 commit	val_bpb	memory_gb	status	description
 783dea5	1.467465	0.0	keep	baseline
+ffdb3cb	1.457051	0.0	keep	WARMDOWN_RATIO=0.3
