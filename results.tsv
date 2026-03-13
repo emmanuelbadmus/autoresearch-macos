@@ -3,3 +3,4 @@ commit	val_bpb	memory_gb	status	description
 ffdb3cb	1.457051	0.0	keep	WARMDOWN_RATIO=0.3
 eacf87e	1.808761	0.0	discard	DEPTH=8 (too large, fewer steps)
 6245653	1.424805	0.0	keep	DEVICE_BATCH_SIZE=32 (grad_accum=1, more steps)
+a61884b	1.395800	0.0	keep	TOTAL_BATCH_SIZE=2^15 DEVICE_BATCH_SIZE=16 (364 steps)
