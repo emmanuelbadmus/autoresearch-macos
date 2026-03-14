@@ -15,3 +15,27 @@ d156e55	1.378830	0.0	discard	EMBEDDING_LR=1.0 (too high)
 fcb6f32	1.380437	0.0	discard	ADAM_BETAS=(0.9, 0.95) worse than 0.8
 c7a2b1c	1.382026	0.0	discard	cosine warmdown (worse than linear)
 070d4dc	1.386574	0.0	discard	DEPTH=3 (more steps but less capacity)
+fc31b10	1.372971	0.0	keep	WARMDOWN_RATIO=0.5
+d98ec43	1.373959	0.0	discard	WARMDOWN_RATIO=0.6
+7a42fe8	1.378165	0.0	discard	WARMUP_RATIO=0.05
+1ab504b	1.377548	0.0	discard	SCALAR_LR=0.1
+d88d6c7	1.376283	0.0	discard	batch=12288
+6f14489	1.378384	0.0	discard	softcap=30
+b26c9de	1.485061	0.0	discard	no VE (VE crucial)
+599f851	1.373500	0.0	discard	Muon momentum ramp 700 steps
+69e7a7e	3.412588	0.0	discard	weight tying (high embedding_lr destroys unembedding)
+6d082e5	1.377535	0.0	discard	EMBEDDING_LR=0.3 (too low)
+ef1d678	1.422443	0.0	discard	UNEMBEDDING_LR=0.01 (too high)
+2e3b5e9	1.375568	0.0	discard	SwiGLU MLP 3x hidden (slightly worse)
+0ddbd29	1.371974	0.0	keep	ADAM_BETAS=(0.7, 0.95) lower beta1
+7dfa8eb	1.369856	0.0	keep	ADAM_BETAS=(0.6, 0.95) even lower beta1
+ebabd8f	1.379756	0.0	discard	ADAM_BETAS=(0.5, 0.95) too low
+161ba64	1.371713	0.0	discard	MATRIX_LR=0.04 (0.05 still better)
+813d6eb	1.370411	0.0	discard	WARMDOWN_RATIO=0.55 (0.5 still best)
+d37b5b0	1.372236	0.0	discard	ve_gate_channels=64 (worse)
+d5c10f9	1.381208	0.0	discard	VE all layers (15.7M params too big fewer steps)
+36b00c9	1.373560	0.0	discard	MATRIX_LR=0.06 retry with beta1=0.6 (still worse)
+1408639	1.370075	0.0	discard	softcap=10 (very close but still worse)
+4a8e339	1.377577	0.0	discard	EMA eval decay=0.99 (blurs converged warmdown state)
+ac3f5f8	1.380799	0.0	discard	parallel attn+MLP (PaLM style - worse)
+3cb5dfb	1.377614	0.0	discard	ADAM_BETAS=(0.6, 0.9) lower beta2 (beta2=0.95 still best)
